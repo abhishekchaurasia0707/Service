@@ -3,9 +3,9 @@ kind: Service
 metadata:
   name: mobile-svc
 spec:
-  - type: ClusterIp
-    selector:
-      app: mobile
-    ports:
-      - port: 80
-        targetPort: 80
+  type: ClusterIP
+  selector:
+    app: mobile
+  ports:
+    - port: 80
+      targetPort: 80

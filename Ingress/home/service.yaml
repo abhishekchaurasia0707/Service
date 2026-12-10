@@ -3,9 +3,9 @@ kind: Service
 metadata:
   name: home-svc
 spec:
-  - type: ClusterIp
-    selector:
-      app: home
-    ports:
-      - port: 80
-        targetPort: 80
+  type: ClusterIP
+  selector:
+    app: home
+  ports:
+    - port: 80
+      targetPort: 80

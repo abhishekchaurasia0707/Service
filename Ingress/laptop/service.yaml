@@ -3,9 +3,9 @@ kind: Service
 metadata:
   name: laptop-svc
 spec:
-  - type: ClusterIp
-    selector:
-      app: laptop
-    ports:
-      - port: 80
-        targetPort: 80
+  type: ClusterIP
+  selector:
+    app: laptop
+  ports:
+    - port: 80
+      targetPort: 80

@@ -5,7 +5,8 @@ metadata:
 spec:
   replicas: 1
   selector:
-    app: home
+    matchLabels:
+      app: home
   template:
     metadata:
       labels:
@@ -23,4 +24,5 @@ spec:
             limits:
               cpu: 200m
               memory: 256Mi
+
     
